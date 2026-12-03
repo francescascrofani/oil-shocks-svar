@@ -1,6 +1,6 @@
 # Do Oil Shocks Drive the Business Cycle? An Internal-Instrument Structural VAR Approach
 
-Final project for the course Macroeconomic Policy Evaluation (M.Sc. Applied Economics, University of Padova, 2026/27).
+Final project for the course Macroeconomic Policy Evaluation (M.Sc. Applied Economics, University of Padova, 2025/26).
 The paper is in [`paper/scrofanifrancesca2026.pdf`](paper/scrofanifrancesca2026.pdf).
 
 ## What the project does
